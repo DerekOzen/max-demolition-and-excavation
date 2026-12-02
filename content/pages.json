@@ -2233,5 +2233,21 @@
     "updatedBy": "joshua",
     "featuredImage": "/uploads/max-demolition-logo-transparent-dd205738.png",
     "featuredImageAlt": "Max Demolition logo"
+  },
+  {
+    "id": "pg-139",
+    "path": "/home-2",
+    "type": "page",
+    "title": "Home 2",
+    "seoTitle": "Sydney Demolition Contractors | Max Demolition & Excavation",
+    "seoDescription": "Licensed Sydney demolition contractors (AD214737). House and commercial demolition, asbestos managed, excavation and cartage on one contract.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "updatedAt": "2026-12-02T23:49:31.304Z",
+    "updatedBy": "joshua",
+    "createdAt": "2026-12-02T23:49:31.304Z",
+    "createdBy": "joshua"
   }
 ]

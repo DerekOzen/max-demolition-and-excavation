@@ -2555,8 +2555,9 @@
     "status": "published",
     "createdAt": "2026-12-03T00:52:31.281Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T00:55:33.327Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T03:01:48.777Z",
+    "updatedBy": "joshua",
+    "noindex": true
   },
   {
     "id": "pg-283",

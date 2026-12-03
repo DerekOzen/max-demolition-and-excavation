@@ -2311,7 +2311,7 @@
   {
     "id": "pg-267",
     "path": "/industries/builders-and-developers",
-    "type": "page",
+    "type": "industry",
     "title": "Demolition Contractors for Builders and Developers | Max",
     "seoTitle": "Demolition Contractors for Builders and Developers | Max",
     "seoDescription": "Demolition contractors for builders and developers in Sydney: strip out, demolition, bulk excavation and cartage on one programme, priced from your drawings.",
@@ -2321,13 +2321,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T00:52:31.281Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T00:52:31.281Z",
+    "updatedAt": "2026-12-03T00:54:18.635Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-268",
     "path": "/industries/civil-and-head-contractors",
-    "type": "page",
+    "type": "industry",
     "title": "Demolition and Excavation Subcontractor for Head Contractors",
     "seoTitle": "Demolition and Excavation Subcontractor for Head Contractors",
     "seoDescription": "Demolition, strip out, bulk excavation and earthworks as a subcontract package for civil and head contractors, under your site rules and your programme.",
@@ -2337,13 +2337,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T00:52:31.281Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T00:52:31.281Z",
+    "updatedAt": "2026-12-03T00:54:18.635Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-272",
     "path": "/industries/homeowners",
-    "type": "page",
+    "type": "industry",
     "title": "Knock Down Rebuild Sydney: Demolition and Site Works | Max",
     "seoTitle": "Knock Down Rebuild Sydney: Demolition and Site Works | Max",
     "seoDescription": "Planning a knock down rebuild in Sydney? See the five stages before your builder starts, what you can leave to us, and what the demolition side costs and includes.",
@@ -2353,7 +2353,7 @@
     "status": "draft",
     "createdAt": "2026-12-03T00:52:31.281Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T00:52:31.281Z",
+    "updatedAt": "2026-12-03T00:54:18.635Z",
     "updatedBy": "joshua"
   },
   {

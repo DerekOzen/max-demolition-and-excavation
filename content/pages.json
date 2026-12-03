@@ -2722,7 +2722,7 @@
   {
     "id": "pg-299",
     "path": "/locations",
-    "type": "page",
+    "type": "location",
     "title": "Areas We Serve: Wollongong to Newcastle | Max Demolition",
     "seoTitle": "Areas We Serve: Wollongong to Newcastle | Max Demolition",
     "seoDescription": "Twelve regions and seventy four suburbs from Wollongong through Greater Sydney and the Central Coast to Newcastle. Find your area and what changes the job there.",
@@ -2732,13 +2732,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-300",
     "path": "/locations/nsw/demolition-central-coast",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Central Coast: Gosford to The Entrance | Max",
     "seoTitle": "Demolition Central Coast: Gosford to The Entrance | Max",
     "seoDescription": "Demolition on the Central Coast, Gosford to The Entrance: holiday era fibro, steep beachside blocks and narrow streets, with excavation and cartage on one contract.",
@@ -2748,13 +2748,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-301",
     "path": "/locations/nsw/demolition-eastern-suburbs",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Eastern Suburbs: Maroubra and Malabar | Max",
     "seoTitle": "Demolition Eastern Suburbs: Maroubra and Malabar | Max",
     "seoDescription": "Demolition in the Eastern Suburbs on tight coastal blocks: no side access, weathered fibro and street parking that decides the truck. Maroubra and Malabar covered.",
@@ -2764,13 +2764,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-302",
     "path": "/locations/nsw/demolition-hills-district",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Hills District: Castle Hill to Rouse Hill | Max",
     "seoTitle": "Demolition Hills District: Castle Hill to Rouse Hill | Max",
     "seoDescription": "Demolition in the Hills District on large sloping blocks, where mature trees set the programme and benching is part of most scopes. Five suburbs covered.",
@@ -2780,13 +2780,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-303",
     "path": "/locations/nsw/demolition-illawarra",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Illawarra: Wollongong to Kiama | Max Demolition",
     "seoTitle": "Demolition Illawarra: Wollongong to Kiama | Max Demolition",
     "seoDescription": "Demolition across the Illawarra between the escarpment and the sea: steep blocks, benched cuts and unknown fill from an industrial past. Seven suburbs covered.",
@@ -2796,13 +2796,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-304",
     "path": "/locations/nsw/demolition-inner-west-ryde",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Inner West and Ryde: Strathfield to Epping | Max",
     "seoTitle": "Demolition Inner West and Ryde: Strathfield to Epping | Max",
     "seoDescription": "Demolition in the Inner West and Ryde on narrow older blocks with semis, terraces and shared walls, plus apartment sites with basements to follow.",
@@ -2812,13 +2812,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-305",
     "path": "/locations/nsw/demolition-newcastle-and-lake-macquarie",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Lake Macquarie and Newcastle Region | Max",
     "seoTitle": "Demolition Lake Macquarie and Newcastle Region | Max",
     "seoDescription": "Demolition across Lake Macquarie, Newcastle and Maitland: post industrial land, dense older housing and contaminated ground handled as part of the job.",
@@ -2828,13 +2828,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-306",
     "path": "/locations/nsw/demolition-northern-beaches",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Northern Beaches: Manly to Frenchs Forest | Max",
     "seoTitle": "Demolition Northern Beaches: Manly to Frenchs Forest | Max",
     "seoDescription": "Demolition on the Northern Beaches, where blocks are tight, sandstone is close to the surface and there is nowhere to put spoil. Access worked out before the quote.",
@@ -2844,13 +2844,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-307",
     "path": "/locations/nsw/demolition-north-shore",
-    "type": "page",
+    "type": "location",
     "title": "Demolition North Shore: Chatswood to Hornsby | Max Demolition",
     "seoTitle": "Demolition North Shore: Chatswood to Hornsby | Max Demolition",
     "seoDescription": "Demolition on the North Shore: shale on the ridges, sandstone in the gullies, significant trees and steep battle axe driveways. Four suburbs covered.",
@@ -2860,13 +2860,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-308",
     "path": "/locations/nsw/demolition-penrith-hawkesbury",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Hawkesbury and Penrith: Rural and Suburban | Max",
     "seoTitle": "Demolition Hawkesbury and Penrith: Rural and Suburban | Max",
     "seoDescription": "Demolition across Penrith and the Hawkesbury: suburban knockdowns, rural sheds and farm structures, flood affected land and long hauls to disposal.",
@@ -2876,13 +2876,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-309",
     "path": "/locations/nsw/demolition-south-west-sydney",
-    "type": "page",
+    "type": "location",
     "title": "Demolition South West Sydney: Liverpool to Oran Park | Max",
     "seoTitle": "Demolition South West Sydney: Liverpool to Oran Park | Max",
     "seoDescription": "Demolition in South West Sydney: post-war and village stock coming down, and greenfield blocks in the growth estates cut, filled and levelled for builders.",
@@ -2892,13 +2892,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-310",
     "path": "/locations/nsw/demolition-sutherland-shire",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Sutherland Shire and St George | Max Demolition",
     "seoTitle": "Demolition Sutherland Shire and St George | Max Demolition",
     "seoDescription": "Demolition across the Sutherland Shire and St George: freestanding houses a street from walk up unit blocks, with basements straight after the knockdown.",
@@ -2908,13 +2908,13 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   },
   {
     "id": "pg-311",
     "path": "/locations/nsw/demolition-western-sydney",
-    "type": "page",
+    "type": "location",
     "title": "Demolition Western Sydney: Auburn to Seven Hills | Max",
     "seoTitle": "Demolition Western Sydney: Auburn to Seven Hills | Max",
     "seoDescription": "Demolition across Western Sydney: houses, unit blocks, shops and factories, with asbestos managed first and the spoil carted on the same contract.",
@@ -2924,7 +2924,7 @@
     "status": "draft",
     "createdAt": "2026-12-03T01:35:56.736Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-03T01:35:56.736Z",
+    "updatedAt": "2026-12-03T01:36:33.569Z",
     "updatedBy": "joshua"
   }
 ]

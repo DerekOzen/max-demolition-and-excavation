@@ -169,7 +169,7 @@
   },
   {
     "id": "pg-142",
-    "path": "/",
+    "path": "/demolition-and-excavation-contractors-sydney-max-demolition-and-excavation",
     "type": "page",
     "title": "Demolition and Excavation Contractors Sydney | Max Demolition and Excavation",
     "seoTitle": "Demolition & Excavation Company Sydney | Max Demolition",
@@ -180,9 +180,9 @@
     "status": "published",
     "createdAt": "2026-10-12T08:14:03.968Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-15T23:57:28.398Z",
-    "updatedBy": "sebastian",
-    "isHome": true,
+    "updatedAt": "2026-12-03T00:45:24.985Z",
+    "updatedBy": "joshua",
+    "isHome": false,
     "featuredImageAlt": "Image Represents Demolition & Excavation Services in Sydney.",
     "featuredImage": "/uploads/demolition-brick-rubble-cleared-site-sydney.webp"
   },
@@ -2236,7 +2236,7 @@
   },
   {
     "id": "pg-139",
-    "path": "/home-2",
+    "path": "/",
     "type": "page",
     "title": "Home 2",
     "seoTitle": "Sydney Demolition Contractors | Max Demolition & Excavation",
@@ -2244,10 +2244,11 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-2",
-    "status": "draft",
-    "updatedAt": "2026-12-02T23:50:01.726Z",
+    "status": "published",
+    "updatedAt": "2026-12-03T00:45:24.985Z",
     "updatedBy": "joshua",
     "createdAt": "2026-12-02T23:49:31.304Z",
-    "createdBy": "joshua"
+    "createdBy": "joshua",
+    "isHome": true
   }
 ]

@@ -2242,13 +2242,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-19T03:32:49.057Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
+    "updatedAt": "2026-12-03T02:59:09.045Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/house-demolition-cost-in-sydney-what-act-f08426e4.jpg",
-    "featuredImageAlt": "Excavator demolishing a brick and tile house on a suburban Sydney block with debris stacked across the slab"
+    "featuredImageAlt": "Excavator demolishing a brick and tile house on a suburban Sydney block with debris stacked across the slab",
+    "isHome": false
   },
   {
     "id": "pg-135",
@@ -2260,13 +2261,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-19T03:32:49.057Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
+    "updatedAt": "2026-12-03T02:59:09.045Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/rock-excavation-on-the-northern-beaches--da39c601.jpg",
-    "featuredImageAlt": "Excavator fitted with a rock hammer breaking sandstone on a sloping Northern Beaches block above the coast"
+    "featuredImageAlt": "Excavator fitted with a rock hammer breaking sandstone on a sloping Northern Beaches block above the coast",
+    "isHome": false
   },
   {
     "id": "pg-137",
@@ -2278,13 +2280,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-19T03:32:49.057Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
+    "updatedAt": "2026-12-03T02:59:09.045Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/asbestos-testing-before-you-buy-or-renov-dc25d516.jpg",
-    "featuredImageAlt": "Inspector in gloves cutting a small sample from weathered fibro wall cladding on an older home and sealing it into a specimen jar"
+    "featuredImageAlt": "Inspector in gloves cutting a small sample from weathered fibro wall cladding on an older home and sealing it into a specimen jar",
+    "isHome": false
   },
   {
     "id": "pg-138",
@@ -2296,13 +2299,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-11-06T04:29:00.707Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
+    "updatedAt": "2026-12-03T02:59:09.045Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/what-is-a-site-cut-and-when-a-sloping-bl-0a7ff41b.jpg",
-    "featuredImageAlt": "Excavator cutting a level building platform into a sloping Sydney block with a sandstone face exposed on the high side"
+    "featuredImageAlt": "Excavator cutting a level building platform into a sloping Sydney block with a sandstone face exposed on the high side",
+    "isHome": false
   },
   {
     "id": "pg-140",
@@ -2314,13 +2318,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-11-06T04:29:00.707Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
+    "updatedAt": "2026-12-03T02:59:09.045Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/how-long-does-it-take-to-demolish-a-hous-d2adc1c8.jpg",
-    "featuredImageAlt": "Excavator bringing down a single storey Sydney house while a tipper waits in the driveway to load debris"
+    "featuredImageAlt": "Excavator bringing down a single storey Sydney house while a tipper waits in the driveway to load debris",
+    "isHome": false
   },
   {
     "id": "pg-141",
@@ -2332,13 +2337,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-11-06T04:29:00.707Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
+    "updatedAt": "2026-12-03T02:59:09.045Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/what-is-friable-asbestos-and-why-it-is-t-410e1deb.jpg",
-    "featuredImageAlt": "Deteriorated asbestos pipe lagging exposed in a ceiling cavity of an older Sydney building"
+    "featuredImageAlt": "Deteriorated asbestos pipe lagging exposed in a ceiling cavity of an older Sydney building",
+    "isHome": false
   },
   {
     "id": "pg-264",
@@ -2350,13 +2356,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-11-06T05:10:20.513Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
+    "updatedAt": "2026-12-03T02:59:09.045Z",
     "updatedBy": "joshua",
     "featuredImage": "/uploads/max-demolition-logo-transparent-dd205738.png",
-    "featuredImageAlt": "Max Demolition logo"
+    "featuredImageAlt": "Max Demolition logo",
+    "isHome": false
   },
   {
     "id": "pg-139",

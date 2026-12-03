@@ -222,13 +222,14 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-16T04:57:54.418Z",
-    "updatedBy": "daniel",
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
     "featuredImage": "/uploads/asbestos-roof-removal-licensed-removalists-sydney.webp",
-    "featuredImageAlt": "This image represent licensed workers in protective gear performing asbestos removal on a corrugated roof"
+    "featuredImageAlt": "This image represent licensed workers in protective gear performing asbestos removal on a corrugated roof",
+    "isHome": false
   },
   {
     "id": "pg-145",
@@ -240,11 +241,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
+    "isHome": false
   },
   {
     "id": "pg-146",
@@ -256,11 +258,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
+    "isHome": false
   },
   {
     "id": "pg-147",
@@ -272,11 +275,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
+    "isHome": false
   },
   {
     "id": "pg-148",
@@ -288,11 +292,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
+    "isHome": false
   },
   {
     "id": "pg-149",
@@ -304,11 +309,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
+    "isHome": false
   },
   {
     "id": "pg-150",
@@ -320,11 +326,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
+    "isHome": false
   },
   {
     "id": "pg-151",
@@ -336,11 +343,12 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-3",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-12T08:37:34.561Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-11-09T01:33:11.418Z",
-    "updatedBy": "joshua"
+    "updatedAt": "2026-12-03T01:39:10.403Z",
+    "updatedBy": "joshua",
+    "isHome": false
   },
   {
     "id": "pg-152",

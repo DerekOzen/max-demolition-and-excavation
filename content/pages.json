@@ -3590,5 +3590,21 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-03T02:20:31.478Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-351",
+    "path": "/locations/nsw/demolition-wentworthville",
+    "type": "location",
+    "title": "Demolition Wentworthville: Knockdown and Site Cut Together",
+    "seoTitle": "Demolition Wentworthville: Knockdown and Site Cut Together",
+    "seoDescription": "Demolition and site cut in Wentworthville, where the knockdown and the excavation usually run as one. Common here: knockdown and site cut as one movement.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-03T02:20:38.948Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-03T02:20:38.948Z",
+    "updatedBy": "joshua"
   }
 ]

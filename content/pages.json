@@ -4031,5 +4031,21 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-03T02:44:22.800Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-377",
+    "path": "/locations/nsw/demolition-strathfield",
+    "type": "location",
+    "title": "Demolition Strathfield: Heritage Elements and Deep Blocks",
+    "seoTitle": "Demolition Strathfield: Heritage Elements and Deep Blocks",
+    "seoDescription": "Demolition in Strathfield on large older blocks, where heritage controls often settle what can be. Common here: partial demolition with a retained element.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-03T02:44:30.742Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-03T02:44:30.742Z",
+    "updatedBy": "joshua"
   }
 ]

@@ -3,13 +3,15 @@
     "from": "/about-us",
     "to": "/about",
     "code": 301,
-    "at": "2026-10-12T09:51:57.872Z"
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/about-us"
   },
   {
     "from": "/contact-us",
     "to": "/contact",
     "code": 301,
-    "at": "2026-10-12T09:51:57.872Z"
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/contact-us"
   },
   {
     "from": "/demolition",
@@ -52,5 +54,54 @@
     "to": "/resources",
     "code": 301,
     "at": "2026-10-12T09:51:57.872Z"
+  },
+  {
+    "from": "/services/demolition",
+    "to": "/",
+    "code": 301,
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/services/demolition"
+  },
+  {
+    "from": "/services/site-clearing-land-remediation",
+    "to": "/services/site-clearing-land-remediation/site-clearing",
+    "code": 301,
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/services/site-clearing-land-remediation"
+  },
+  {
+    "from": "/services/haulage-waste",
+    "to": "/services/haulage-waste/spoil-removal-and-cartage",
+    "code": 301,
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/services/haulage-waste"
+  },
+  {
+    "from": "/industries",
+    "to": "/industries/builders-and-developers",
+    "code": 301,
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/industries"
+  },
+  {
+    "from": "/locations/nsw",
+    "to": "/locations",
+    "code": 301,
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/locations/nsw"
+  },
+  {
+    "from": "/services/site-clearing-land-remediation/site-rehabilitation",
+    "to": "/services/site-clearing-land-remediation/fill-supply-and-land-repair",
+    "code": 301,
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/services/site-clearing-land-remediation/site-rehabilitation"
+  },
+  {
+    "from": "/blog",
+    "to": "/resources",
+    "code": 301,
+    "at": "2026-12-03T03:18:40.746Z",
+    "fromRaw": "/blog"
   }
 ]

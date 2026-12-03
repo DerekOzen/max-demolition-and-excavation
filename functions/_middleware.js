@@ -1,15 +1,19 @@
-// Nifty — redirect handler (Cloudflare Pages Function). v2
+// Nifty — redirect handler (Cloudflare Pages Function). v3
 // Managed by the dashboard — 301 Redirect Bulk Delete & Replace. Do not edit by hand.
 //
-// Two safe jobs:
-//  1) If this site has a live custom domain, send the Cloudflare *.pages.dev duplicate
-//     address to that domain with a 301 (so the pages.dev copy doesn't linger or get indexed).
-//  2) Case-insensitive redirects: Cloudflare matches _redirects case-sensitively, so a visit
-//     like /tiler-Parramatta/ never fires the /tiler-parramatta/ rule. ONLY when a page would
-//     otherwise 404, we send a mixed-case page path to its lowercase form, where the rule lives.
-//
-// Safe by design: the case fix runs AFTER normal serving and only on a genuine 404, so real
-// pages, assets and existing redirects are untouched; a path that looks like a file is left alone.
+// Jobs (all run ONLY after normal serving, and only when a request would otherwise 404 — real pages,
+// assets and existing redirects are never touched; a path that looks like a file is left alone):
+//  1) If this site has a live custom domain, send the Cloudflare *.pages.dev duplicate address to that
+//     domain with a 301 (so the pages.dev copy doesn't linger or get indexed).
+//  2) Old/deleted URL -> its redirect target, DIRECTLY. These sites use trailing-slash URLs, so an old
+//     link requested without its slash (or in the wrong case) — exactly what Google indexed and what
+//     people click — matches neither an asset nor Cloudflare's slash/case-sensitive _redirects, and
+//     404s. REDIRECTS below is this site's own redirect map, keyed by the canonical (lowercase + single
+//     trailing slash) old path; we send the visitor STRAIGHT to the final target in ONE 301 — no
+//     /old -> /old/ -> /target chain, whatever capitalisation or trailing slash they used.
+//  3) Otherwise, if only the slash/case differs from a real page, send them to its canonical form.
+
+const REDIRECTS = {"/about-us/":"/about/","/contact-us/":"/contact/","/demolition/":"/services/demolition/","/services/asbestos-removal/":"/services/asbestos-services/","/services/bulk-excavation/":"/services/excavation/bulk-excavation/","/services/site-remediation/":"/services/site-clearing-land-remediation/land-remediation/","/services/truck-hire/":"/services/haulage-waste/spoil-removal-and-cartage/","/services/shoring/":"/services/excavation/basement-excavation/","/category/blog/":"/resources/","/services/demolition/":"/","/services/site-clearing-land-remediation/":"/services/site-clearing-land-remediation/site-clearing/","/services/haulage-waste/":"/services/haulage-waste/spoil-removal-and-cartage/","/industries/":"/industries/builders-and-developers/","/locations/nsw/":"/locations/","/services/site-clearing-land-remediation/site-rehabilitation/":"/services/site-clearing-land-remediation/fill-supply-and-land-repair/","/blog/":"/resources/"};
 
 export async function onRequest(context) {
   const { request, next } = context;
@@ -35,11 +39,20 @@ export async function onRequest(context) {
 
   const path = url.pathname;
   const last = path.split("/").pop() || "";
-  const looksLikeFile = /\.[a-z0-9]{1,8}$/i.test(last);
-  const lower = path.toLowerCase();
-  if (!looksLikeFile && lower !== path) {
-    url.pathname = lower;
-    return Response.redirect(url.toString(), 301);
+  if (/\.[a-z0-9]{1,8}$/i.test(last)) return res; // looks like a file — leave alone
+
+  // Canonical page form on these trailing-slash sites: lowercase, exactly one trailing slash.
+  const canonical = path.toLowerCase().replace(/\/+$/, "") + "/";
+
+  // 2) Old/deleted URL with a redirect -> straight to the final target (one hop), any case/slash.
+  const target = REDIRECTS[canonical];
+  if (target) return Response.redirect(new URL(target, url).toString(), 301);
+
+  // 3) Only slash/case differs from a real page -> canonical form (the page itself then serves it).
+  if (canonical !== path && canonical !== "/") {
+    const u = new URL(url.toString());
+    u.pathname = canonical;
+    return Response.redirect(u.toString(), 301);
   }
   return res;
 }

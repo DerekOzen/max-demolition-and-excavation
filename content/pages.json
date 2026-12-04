@@ -2382,11 +2382,13 @@
     "headerPartId": "header-4",
     "footerPartId": "footer-2",
     "status": "published",
-    "updatedAt": "2026-12-03T00:48:21.854Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-04T03:53:20.085Z",
+    "updatedBy": "sebastian",
     "createdAt": "2026-12-02T23:49:31.304Z",
     "createdBy": "joshua",
-    "isHome": true
+    "isHome": true,
+    "featuredImage": "/uploads/basement-excavation-two-excavators-sydney.webp",
+    "featuredImageAlt": "Max Demolition and Excavation Hitachi excavator and a second machine cutting a basement excavation on a Sydney residential site, with the dig face battered back and shoring in place"
   },
   {
     "id": "pg-263",

@@ -4850,5 +4850,53 @@
     "updatedBy": "sebastian",
     "featuredImage": "/uploads/basement-excavation-auburn-job-043.webp",
     "featuredImageAlt": "Concrete perimeter wall holding the sides of a deep basement dig"
+  },
+  {
+    "id": "pg-409",
+    "path": "/blog/asbestos-removal-cost-sydney",
+    "type": "post",
+    "title": "Asbestos Removal Cost in Sydney: What Sets the Price",
+    "seoTitle": "Asbestos Removal Cost in Sydney: What Sets the Price",
+    "seoDescription": "What really sets the cost of asbestos removal in Sydney: testing, bonded or friable, access, air monitoring, clearance and licensed disposal, step by step.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-10T00:15:36.934Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T00:15:36.934Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-410",
+    "path": "/blog/asbestos-clearance-certificate-nsw",
+    "type": "post",
+    "title": "Asbestos Clearance Certificates in NSW: How They Work",
+    "seoTitle": "Asbestos Clearance Certificates in NSW: How They Work",
+    "seoDescription": "What an asbestos clearance certificate is in NSW, who can issue one, what the inspection checks after removal, and what happens if an area fails clearance.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-10T00:15:36.934Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T00:15:36.934Z",
+    "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-411",
+    "path": "/blog/excavation-cost-sydney",
+    "type": "post",
+    "title": "Excavation Cost in Sydney: What Drives the Price",
+    "seoTitle": "Excavation Cost in Sydney: What Drives the Price",
+    "seoDescription": "What sets the cost of excavation in Sydney: rock or soil, volume, access, machine size, spoil classification and cartage, and what to send for an accurate price.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-10T00:15:36.934Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T00:15:36.934Z",
+    "updatedBy": "gabriel"
   }
 ]

@@ -4922,5 +4922,21 @@
     "updatedAt": "2026-12-10T01:23:52.144Z",
     "updatedBy": "gabriel",
     "isHome": false
+  },
+  {
+    "id": "pg-413",
+    "path": "/resources",
+    "type": "post",
+    "title": "Demolition and Excavation Resources and Guides | Max",
+    "seoTitle": "Demolition and Excavation Resources and Guides | Max",
+    "seoDescription": "Guides on demolition cost, timelines, site cuts, rock excavation and asbestos, written by the team on site, plus short answers to the questions people ask first.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:24:47.179Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T01:24:47.179Z",
+    "updatedBy": "gabriel"
   }
 ]

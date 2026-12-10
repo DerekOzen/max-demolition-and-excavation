@@ -4843,13 +4843,14 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-12-03T02:59:55.453Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-04T04:38:59.633Z",
-    "updatedBy": "sebastian",
+    "updatedAt": "2026-12-10T01:20:12.844Z",
+    "updatedBy": "gabriel",
     "featuredImage": "/uploads/basement-excavation-auburn-job-043.webp",
-    "featuredImageAlt": "Concrete perimeter wall holding the sides of a deep basement dig"
+    "featuredImageAlt": "Concrete perimeter wall holding the sides of a deep basement dig",
+    "isHome": false
   },
   {
     "id": "pg-409",

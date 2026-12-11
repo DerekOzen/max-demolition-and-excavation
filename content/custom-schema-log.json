@@ -1,6 +1,408 @@
 {
   "batches": [
     {
+      "batchId": "csg-mxi9f939-xt9h",
+      "at": "2026-12-11T00:40:46.533Z",
+      "count": 79,
+      "changes": [
+        {
+          "path": "/",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-004",
+          "newRecordId": "SCHEMA-CCB5AF03"
+        },
+        {
+          "path": "/about",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-001",
+          "newRecordId": "SCHEMA-A43EB0FF"
+        },
+        {
+          "path": "/capability-statement",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-002",
+          "newRecordId": "SCHEMA-CF4E211A"
+        },
+        {
+          "path": "/contact",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-003",
+          "newRecordId": "SCHEMA-9D8F991F"
+        },
+        {
+          "path": "/industries/builders-and-developers",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-005",
+          "newRecordId": "SCHEMA-F38AE036"
+        },
+        {
+          "path": "/industries/civil-and-head-contractors",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-006",
+          "newRecordId": "SCHEMA-7E24FDD9"
+        },
+        {
+          "path": "/industries/homeowners",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-007",
+          "newRecordId": "SCHEMA-C8A7314E"
+        },
+        {
+          "path": "/privacy-policy",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-008",
+          "newRecordId": "SCHEMA-721F39FA"
+        },
+        {
+          "path": "/projects",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-009",
+          "newRecordId": "SCHEMA-5CBD7715"
+        },
+        {
+          "path": "/request-a-quote",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-010",
+          "newRecordId": "SCHEMA-FB677E21"
+        },
+        {
+          "path": "/terms-and-conditions",
+          "oldRecordId": "SCHEMA-MAXDEMO-B1-011",
+          "newRecordId": "SCHEMA-6E7822B7"
+        },
+        {
+          "path": "/services",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-001",
+          "newRecordId": "SCHEMA-349537CD"
+        },
+        {
+          "path": "/services/demolition/commercial-industrial-demolition",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-002",
+          "newRecordId": "SCHEMA-C21820C4"
+        },
+        {
+          "path": "/services/demolition/hand-demolition",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-003",
+          "newRecordId": "SCHEMA-8154E858"
+        },
+        {
+          "path": "/services/demolition/multi-unit-apartment-demolition",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-004",
+          "newRecordId": "SCHEMA-EAD8FDF2"
+        },
+        {
+          "path": "/services/demolition/partial-demolition",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-005",
+          "newRecordId": "SCHEMA-24427288"
+        },
+        {
+          "path": "/services/demolition/residential-demolition",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-006",
+          "newRecordId": "SCHEMA-D0D449A5"
+        },
+        {
+          "path": "/services/demolition/service-station-demolition",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-007",
+          "newRecordId": "SCHEMA-59B4CA78"
+        },
+        {
+          "path": "/services/demolition/strip-outs",
+          "oldRecordId": "SCHEMA-MAXDEMO-B2-008",
+          "newRecordId": "SCHEMA-2D493FA5"
+        },
+        {
+          "path": "/services/excavation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-001",
+          "newRecordId": "SCHEMA-8D92A4B0"
+        },
+        {
+          "path": "/services/excavation/basement-excavation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-002",
+          "newRecordId": "SCHEMA-E32383CC"
+        },
+        {
+          "path": "/services/excavation/bulk-excavation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-003",
+          "newRecordId": "SCHEMA-899DDC38"
+        },
+        {
+          "path": "/services/excavation/detailed-excavation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-004",
+          "newRecordId": "SCHEMA-B3231CCB"
+        },
+        {
+          "path": "/services/excavation/earthworks",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-005",
+          "newRecordId": "SCHEMA-C672AE4B"
+        },
+        {
+          "path": "/services/excavation/pool-excavation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-006",
+          "newRecordId": "SCHEMA-D3F34A0F"
+        },
+        {
+          "path": "/services/excavation/rock-excavation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-007",
+          "newRecordId": "SCHEMA-550F8354"
+        },
+        {
+          "path": "/services/excavation/site-cut-and-levelling",
+          "oldRecordId": "SCHEMA-MAXDEMO-B3-008",
+          "newRecordId": "SCHEMA-A921868A"
+        },
+        {
+          "path": "/locations",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-001",
+          "newRecordId": "SCHEMA-0AE3A2D2"
+        },
+        {
+          "path": "/locations/nsw/demolition-central-coast",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-002",
+          "newRecordId": "SCHEMA-FFC063FA"
+        },
+        {
+          "path": "/locations/nsw/demolition-eastern-suburbs",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-003",
+          "newRecordId": "SCHEMA-06608969"
+        },
+        {
+          "path": "/locations/nsw/demolition-hills-district",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-004",
+          "newRecordId": "SCHEMA-2506A450"
+        },
+        {
+          "path": "/locations/nsw/demolition-illawarra",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-005",
+          "newRecordId": "SCHEMA-D3B616FC"
+        },
+        {
+          "path": "/locations/nsw/demolition-inner-west-ryde",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-006",
+          "newRecordId": "SCHEMA-4C619DA3"
+        },
+        {
+          "path": "/locations/nsw/demolition-newcastle-and-lake-macquarie",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-007",
+          "newRecordId": "SCHEMA-0F905B4C"
+        },
+        {
+          "path": "/locations/nsw/demolition-northern-beaches",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-009",
+          "newRecordId": "SCHEMA-9D57673B"
+        },
+        {
+          "path": "/locations/nsw/demolition-north-shore",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-008",
+          "newRecordId": "SCHEMA-77845473"
+        },
+        {
+          "path": "/locations/nsw/demolition-penrith-hawkesbury",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-010",
+          "newRecordId": "SCHEMA-AD1B9C9F"
+        },
+        {
+          "path": "/locations/nsw/demolition-south-west-sydney",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-011",
+          "newRecordId": "SCHEMA-501C3630"
+        },
+        {
+          "path": "/locations/nsw/demolition-sutherland-shire",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-012",
+          "newRecordId": "SCHEMA-52876CBC"
+        },
+        {
+          "path": "/locations/nsw/demolition-western-sydney",
+          "oldRecordId": "SCHEMA-MAXDEMO-B4-013",
+          "newRecordId": "SCHEMA-3379E8B6"
+        },
+        {
+          "path": "/services/asbestos-services",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-001",
+          "newRecordId": "SCHEMA-BE2929AC"
+        },
+        {
+          "path": "/services/asbestos-services/air-monitoring-and-clearance-certificates",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-002",
+          "newRecordId": "SCHEMA-81A31A06"
+        },
+        {
+          "path": "/services/asbestos-services/asbestos-contaminated-soil-removal",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-003",
+          "newRecordId": "SCHEMA-E52B5738"
+        },
+        {
+          "path": "/services/asbestos-services/asbestos-disposal",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-004",
+          "newRecordId": "SCHEMA-53FA1C29"
+        },
+        {
+          "path": "/services/asbestos-services/asbestos-inspections-and-testing",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-005",
+          "newRecordId": "SCHEMA-5D020AF2"
+        },
+        {
+          "path": "/services/asbestos-services/bonded-asbestos-removal",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-006",
+          "newRecordId": "SCHEMA-169E6BD0"
+        },
+        {
+          "path": "/services/asbestos-services/emergency-asbestos-clean-up",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-007",
+          "newRecordId": "SCHEMA-4F7BCF70"
+        },
+        {
+          "path": "/services/asbestos-services/friable-asbestos-removal",
+          "oldRecordId": "SCHEMA-MAXDEMO-B5-008",
+          "newRecordId": "SCHEMA-D6FFE61E"
+        },
+        {
+          "path": "/services/haulage-waste/demolition-waste-removal-and-recycling",
+          "oldRecordId": "SCHEMA-MAXDEMO-B6-001",
+          "newRecordId": "SCHEMA-369CF5A9"
+        },
+        {
+          "path": "/services/haulage-waste/material-delivery",
+          "oldRecordId": "SCHEMA-MAXDEMO-B6-002",
+          "newRecordId": "SCHEMA-FCA07AC3"
+        },
+        {
+          "path": "/services/haulage-waste/spoil-removal-and-cartage",
+          "oldRecordId": "SCHEMA-MAXDEMO-B6-003",
+          "newRecordId": "SCHEMA-EB50759A"
+        },
+        {
+          "path": "/services/site-clearing-land-remediation/fill-supply-and-land-repair",
+          "oldRecordId": "SCHEMA-MAXDEMO-B6-004",
+          "newRecordId": "SCHEMA-20E9E6DB"
+        },
+        {
+          "path": "/services/site-clearing-land-remediation/land-remediation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B6-005",
+          "newRecordId": "SCHEMA-B5E98EE2"
+        },
+        {
+          "path": "/services/site-clearing-land-remediation/site-clearing",
+          "oldRecordId": "SCHEMA-MAXDEMO-B6-006",
+          "newRecordId": "SCHEMA-5E5DC7DA"
+        },
+        {
+          "path": "/locations/nsw/demolition-auburn",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-001",
+          "newRecordId": "SCHEMA-FA84F1D8"
+        },
+        {
+          "path": "/locations/nsw/demolition-austral",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-002",
+          "newRecordId": "SCHEMA-8ADDC94C"
+        },
+        {
+          "path": "/locations/nsw/demolition-bankstown",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-003",
+          "newRecordId": "SCHEMA-9C747C8C"
+        },
+        {
+          "path": "/locations/nsw/demolition-blacktown",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-004",
+          "newRecordId": "SCHEMA-59FCAF67"
+        },
+        {
+          "path": "/locations/nsw/demolition-camden",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-005",
+          "newRecordId": "SCHEMA-E8B2E65E"
+        },
+        {
+          "path": "/locations/nsw/demolition-campbelltown",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-006",
+          "newRecordId": "SCHEMA-E4F605D4"
+        },
+        {
+          "path": "/locations/nsw/demolition-chester-hill",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-007",
+          "newRecordId": "SCHEMA-BC170148"
+        },
+        {
+          "path": "/locations/nsw/demolition-chipping-norton",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-008",
+          "newRecordId": "SCHEMA-DA76B85C"
+        },
+        {
+          "path": "/locations/nsw/demolition-fairfield",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-009",
+          "newRecordId": "SCHEMA-E7F2E24E"
+        },
+        {
+          "path": "/locations/nsw/demolition-granville",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-010",
+          "newRecordId": "SCHEMA-F9E00CB8"
+        },
+        {
+          "path": "/locations/nsw/demolition-greenacre",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-011",
+          "newRecordId": "SCHEMA-49617ABF"
+        },
+        {
+          "path": "/locations/nsw/demolition-guildford",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-012",
+          "newRecordId": "SCHEMA-2E88105F"
+        },
+        {
+          "path": "/locations/nsw/demolition-leppington",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-013",
+          "newRecordId": "SCHEMA-AE89A435"
+        },
+        {
+          "path": "/locations/nsw/demolition-lidcombe",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-014",
+          "newRecordId": "SCHEMA-8781B6DF"
+        },
+        {
+          "path": "/locations/nsw/demolition-liverpool",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-015",
+          "newRecordId": "SCHEMA-E9906879"
+        },
+        {
+          "path": "/locations/nsw/demolition-londonderry",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-016",
+          "newRecordId": "SCHEMA-99B80060"
+        },
+        {
+          "path": "/locations/nsw/demolition-merrylands",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-017",
+          "newRecordId": "SCHEMA-9BED1603"
+        },
+        {
+          "path": "/locations/nsw/demolition-oran-park",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-018",
+          "newRecordId": "SCHEMA-037AA1F5"
+        },
+        {
+          "path": "/locations/nsw/demolition-parramatta",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-019",
+          "newRecordId": "SCHEMA-4325A4B0"
+        },
+        {
+          "path": "/locations/nsw/demolition-penrith",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-020",
+          "newRecordId": "SCHEMA-877D7A9F"
+        },
+        {
+          "path": "/locations/nsw/demolition-richmond",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-021",
+          "newRecordId": "SCHEMA-C477155E"
+        },
+        {
+          "path": "/locations/nsw/demolition-seven-hills",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-022",
+          "newRecordId": "SCHEMA-D85B01C0"
+        },
+        {
+          "path": "/locations/nsw/demolition-st-helens-park",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-023",
+          "newRecordId": "SCHEMA-7AD3D97B"
+        },
+        {
+          "path": "/locations/nsw/demolition-st-marys",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-024",
+          "newRecordId": "SCHEMA-830ED5B4"
+        },
+        {
+          "path": "/locations/nsw/demolition-toongabbie",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-025",
+          "newRecordId": "SCHEMA-98A598F8"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mx6z6a93-6dcu",
       "at": "2026-12-03T03:08:24.039Z",
       "count": 138,

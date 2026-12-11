@@ -1,6 +1,303 @@
 {
   "batches": [
     {
+      "batchId": "csg-mxi9j53h-2evy",
+      "at": "2026-12-11T00:43:47.981Z",
+      "count": 58,
+      "changes": [
+        {
+          "path": "/locations/nsw/demolition-wentworthville",
+          "oldRecordId": "SCHEMA-MAXDEMO-B7-026",
+          "newRecordId": "SCHEMA-50F43186"
+        },
+        {
+          "path": "/locations/nsw/demolition-baulkham-hills",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-001",
+          "newRecordId": "SCHEMA-ADE60D2B"
+        },
+        {
+          "path": "/locations/nsw/demolition-box-hill",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-002",
+          "newRecordId": "SCHEMA-ADBB1693"
+        },
+        {
+          "path": "/locations/nsw/demolition-brookvale",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-003",
+          "newRecordId": "SCHEMA-72D28228"
+        },
+        {
+          "path": "/locations/nsw/demolition-burwood",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-004",
+          "newRecordId": "SCHEMA-FB75A7E2"
+        },
+        {
+          "path": "/locations/nsw/demolition-castle-hill",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-005",
+          "newRecordId": "SCHEMA-B1D43816"
+        },
+        {
+          "path": "/locations/nsw/demolition-chatswood",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-006",
+          "newRecordId": "SCHEMA-2055EBFF"
+        },
+        {
+          "path": "/locations/nsw/demolition-dee-why",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-007",
+          "newRecordId": "SCHEMA-62B6D3F4"
+        },
+        {
+          "path": "/locations/nsw/demolition-epping",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-008",
+          "newRecordId": "SCHEMA-16E1661C"
+        },
+        {
+          "path": "/locations/nsw/demolition-frenchs-forest",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-009",
+          "newRecordId": "SCHEMA-687F7955"
+        },
+        {
+          "path": "/locations/nsw/demolition-gladesville",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-010",
+          "newRecordId": "SCHEMA-ED1F3EBE"
+        },
+        {
+          "path": "/locations/nsw/demolition-hornsby",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-011",
+          "newRecordId": "SCHEMA-A74CAF1A"
+        },
+        {
+          "path": "/locations/nsw/demolition-hurstville",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-012",
+          "newRecordId": "SCHEMA-82221C5C"
+        },
+        {
+          "path": "/locations/nsw/demolition-kellyville",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-013",
+          "newRecordId": "SCHEMA-53BDB432"
+        },
+        {
+          "path": "/locations/nsw/demolition-killara",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-014",
+          "newRecordId": "SCHEMA-DC208303"
+        },
+        {
+          "path": "/locations/nsw/demolition-kogarah",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-015",
+          "newRecordId": "SCHEMA-6B9C014B"
+        },
+        {
+          "path": "/locations/nsw/demolition-lindfield",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-016",
+          "newRecordId": "SCHEMA-2752D164"
+        },
+        {
+          "path": "/locations/nsw/demolition-malabar",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-017",
+          "newRecordId": "SCHEMA-55B9BD9E"
+        },
+        {
+          "path": "/locations/nsw/demolition-manly",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-019",
+          "newRecordId": "SCHEMA-F703AFDA"
+        },
+        {
+          "path": "/locations/nsw/demolition-manly-vale",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-018",
+          "newRecordId": "SCHEMA-FD41A1BE"
+        },
+        {
+          "path": "/locations/nsw/demolition-maroubra",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-020",
+          "newRecordId": "SCHEMA-FB750B75"
+        },
+        {
+          "path": "/locations/nsw/demolition-mona-vale",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-021",
+          "newRecordId": "SCHEMA-B5C7AD93"
+        },
+        {
+          "path": "/locations/nsw/demolition-narrabeen",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-022",
+          "newRecordId": "SCHEMA-C59E85C6"
+        },
+        {
+          "path": "/locations/nsw/demolition-rockdale",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-023",
+          "newRecordId": "SCHEMA-0893067B"
+        },
+        {
+          "path": "/locations/nsw/demolition-rouse-hill",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-024",
+          "newRecordId": "SCHEMA-09404E94"
+        },
+        {
+          "path": "/locations/nsw/demolition-ryde",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-025",
+          "newRecordId": "SCHEMA-03A08675"
+        },
+        {
+          "path": "/locations/nsw/demolition-strathfield",
+          "oldRecordId": "SCHEMA-MAXDEMO-B8-026",
+          "newRecordId": "SCHEMA-DE815223"
+        },
+        {
+          "path": "/locations/nsw/demolition-avoca-beach",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-001",
+          "newRecordId": "SCHEMA-CE6C4B02"
+        },
+        {
+          "path": "/locations/nsw/demolition-belmont",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-002",
+          "newRecordId": "SCHEMA-2DB09C63"
+        },
+        {
+          "path": "/locations/nsw/demolition-charlestown",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-003",
+          "newRecordId": "SCHEMA-94E2CE30"
+        },
+        {
+          "path": "/locations/nsw/demolition-corrimal",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-004",
+          "newRecordId": "SCHEMA-162B147B"
+        },
+        {
+          "path": "/locations/nsw/demolition-dapto",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-005",
+          "newRecordId": "SCHEMA-F1556434"
+        },
+        {
+          "path": "/locations/nsw/demolition-erina",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-006",
+          "newRecordId": "SCHEMA-0D77D46C"
+        },
+        {
+          "path": "/locations/nsw/demolition-figtree",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-007",
+          "newRecordId": "SCHEMA-5D18557F"
+        },
+        {
+          "path": "/locations/nsw/demolition-gosford",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-008",
+          "newRecordId": "SCHEMA-0FDD73D3"
+        },
+        {
+          "path": "/locations/nsw/demolition-kiama",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-009",
+          "newRecordId": "SCHEMA-B2F8D06C"
+        },
+        {
+          "path": "/locations/nsw/demolition-maitland",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-010",
+          "newRecordId": "SCHEMA-3D07501A"
+        },
+        {
+          "path": "/locations/nsw/demolition-merewether",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-011",
+          "newRecordId": "SCHEMA-F568BE84"
+        },
+        {
+          "path": "/locations/nsw/demolition-newcastle",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-012",
+          "newRecordId": "SCHEMA-27F3BF38"
+        },
+        {
+          "path": "/locations/nsw/demolition-shellharbour",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-013",
+          "newRecordId": "SCHEMA-61D3173C"
+        },
+        {
+          "path": "/locations/nsw/demolition-terrigal",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-014",
+          "newRecordId": "SCHEMA-88FFFE84"
+        },
+        {
+          "path": "/locations/nsw/demolition-the-entrance",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-015",
+          "newRecordId": "SCHEMA-07C683F6"
+        },
+        {
+          "path": "/locations/nsw/demolition-thirroul",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-016",
+          "newRecordId": "SCHEMA-69B9FE23"
+        },
+        {
+          "path": "/locations/nsw/demolition-tuggerah",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-017",
+          "newRecordId": "SCHEMA-8AA68528"
+        },
+        {
+          "path": "/locations/nsw/demolition-umina-beach",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-018",
+          "newRecordId": "SCHEMA-24BA31C2"
+        },
+        {
+          "path": "/locations/nsw/demolition-warners-bay",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-019",
+          "newRecordId": "SCHEMA-B38AFC87"
+        },
+        {
+          "path": "/locations/nsw/demolition-wollongong",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-020",
+          "newRecordId": "SCHEMA-BF552952"
+        },
+        {
+          "path": "/locations/nsw/demolition-woy-woy",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-021",
+          "newRecordId": "SCHEMA-AFE4047E"
+        },
+        {
+          "path": "/locations/nsw/demolition-wyong",
+          "oldRecordId": "SCHEMA-MAXDEMO-B9-022",
+          "newRecordId": "SCHEMA-9E5A1A44"
+        },
+        {
+          "path": "/blog/asbestos-testing-before-renovation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-001",
+          "newRecordId": "SCHEMA-EEE6AB1F"
+        },
+        {
+          "path": "/blog/demolition-programme-for-builders",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-002",
+          "newRecordId": "SCHEMA-0B1D9D92"
+        },
+        {
+          "path": "/blog/earthworks-vs-bulk-excavation",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-003",
+          "newRecordId": "SCHEMA-48CF7368"
+        },
+        {
+          "path": "/blog/house-demolition-cost-sydney",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-004",
+          "newRecordId": "SCHEMA-3137BAB1"
+        },
+        {
+          "path": "/blog/how-long-does-it-take-to-demolish-a-house",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-005",
+          "newRecordId": "SCHEMA-50C8B98B"
+        },
+        {
+          "path": "/blog/sandstone-excavation-northern-beaches",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-006",
+          "newRecordId": "SCHEMA-EFD3488C"
+        },
+        {
+          "path": "/blog/what-is-a-site-cut",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-007",
+          "newRecordId": "SCHEMA-15458E42"
+        },
+        {
+          "path": "/blog/what-is-friable-asbestos",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-008",
+          "newRecordId": "SCHEMA-08E6E8BC"
+        },
+        {
+          "path": "/resources",
+          "oldRecordId": "SCHEMA-MAXDEMO-B10-009",
+          "newRecordId": "SCHEMA-9F164F50"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mxi9f939-xt9h",
       "at": "2026-12-11T00:40:46.533Z",
       "count": 79,
